@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/home/ignisdrake/StudioProjects/thermal_printer_demo/android/app"
+    name=":app"
+    type="APP"
+    maven="android:app:unspecified"
+    agpVersion="8.7.0"
+    buildFolder="build"
+    bootClassPath="/home/ignisdrake/Android-setup/platforms/android-34/android.jar:/home/ignisdrake/Android-setup/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

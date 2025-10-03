@@ -1,0 +1,11 @@
+
+/* Ensure libraries/plugins compile with SDK 34 to avoid resource mismatches */
+subprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty("android")) {
+            try {
+                project.android.compileSdkVersion = 34
+            } catch(all) {}
+        }
+    }
+}
